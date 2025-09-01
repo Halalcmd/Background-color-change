@@ -1,0 +1,21 @@
+
+    body {
+    font-family: "Quicksand", sans-serif;
+    font-optical-sizing: auto;
+    
+    font-style: normal;
+     text-align: center;
+     padding: 50px;
+        
+    }
+    button {
+      padding: 10px 20px;
+      margin: 10px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    #colorCode {
+      margin-top: 20px;
+      font-size: 18px;
+      font-weight: bold;
+    }
